@@ -1,0 +1,437 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: inherit;
+    padding: 0;
+    background: #0d1117;
+    color: black;
+    animation: fadeIn 2s ease-in;
+    border-image: auto;
+    text-decoration: solid;
+}
+
+header {
+    background: lemonchiffon;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    background-color: green;
+    text-decoration: solid;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #1f6feb;
+}
+
+.intro {
+    text-align: center;
+    margin-top: 50px;
+    animation: slideUp 1s ease-out;
+}
+
+.intro img {
+    width: 600px;
+    height: auto;
+    border-radius: inherit;
+    transition: transform 0.3s;
+    background-color: yellow;
+    image-resolution: inherit;
+}
+
+.intro img:hover {
+    transform: scale(1.05);
+    image-resolution: inherit;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+
+
+/* About Page CSS */
+body {
+    font-family: 'Verdana', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: blue;
+    transition: background 1s ease;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #6f42c1;
+    padding: 15px;
+    margin: 0;
+}
+
+.navbar li { margin: 0 15px; }
+
+.navbar a {
+    text-decoration: none;
+    color: bisque;
+    font-weight: bold;
+    transition: color 0.4s, border-bottom 0.4s;
+    border-bottom: 2px solid transparent;
+}
+
+.navbar a:hover {
+    color: #ffe066;
+    border-bottom: 2px solid #ffe066;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    animation: zoomIn 1.5s ease;
+}
+
+header img {
+    width: 350px;
+    border-radius: 15px;
+    animation: rotate 8s linear infinite;
+}
+
+@keyframes zoomIn {
+    from { opacity: 0; transform: scale(0.8);}
+    to { opacity: 1; transform: scale(1);}
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+}
+
+section {
+    text-align: center;
+    padding: 30px 20px;
+    animation: fadeText 2s ease;
+}
+
+@keyframes fadeText {
+    from { opacity: 0;}
+    to { opacity: 1;}
+}
+
+
+
+/* Threats Page CSS */
+body {
+    font-family: 'Tahoma', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #ffe4e1;
+    transition: background 1s ease;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #dc3545;
+    padding: 15px;
+    margin: 0;
+}
+
+.navbar li { margin: 0 20px; }
+
+.navbar a {
+    text-decoration: none;
+    color: yellow;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffeb3b;
+    transform: rotate(-5deg) scale(1.1);
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    animation: shake 1s infinite alternate;
+}
+
+header img {
+    width: 300px;
+    border-radius: 12px;
+}
+
+ul {
+    list-style: square;
+    padding: 20px 50px;
+    animation: slideIn 2s ease forwards;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0);}
+    25% { transform: translateX(-5px);}
+    50% { transform: translateX(5px);}
+    75% { transform: translateX(-5px);}
+    100% { transform: translateX(0);}
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-50px);}
+    to { opacity: 1; transform: translateX(0);}
+}
+
+
+
+/* Prevention Page CSS */
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    background: #e6fffa;
+    transition: background 1s ease;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #20c997;
+    padding: 15px;
+    margin: 0;
+}
+
+.navbar li { margin: 0 18px; }
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navbar a:hover {
+    color: #ff6b6b;
+    transform: scale(1.2) rotate(-3deg);
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    animation: fadeInUp 1.5s ease;
+}
+
+header img {
+    width: 320px;
+    border-radius: 10px;
+    animation: bounce 2s infinite alternate;
+}
+
+ul {
+    list-style: disc;
+    padding: 20px 50px;
+    animation: fadeSlide 2s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0);}
+    100% { transform: translateY(-20px);}
+}
+
+@keyframes fadeSlide {
+    from { opacity: 0; transform: translateX(50px);}
+    to { opacity: 1; transform: translateX(0);}
+}
+
+
+
+/* Resources Page CSS */
+body {
+    font-family: 'Courier New', monospace;
+    margin: 0;
+    padding: 0;
+    background: #fffbe6;
+    transition: background 1s ease;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #fd7e14;
+    padding: 15px;
+    margin: 0;
+}
+
+.navbar li { margin: 0 15px; }
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navbar a:hover {
+    color: #198754;
+    transform: scale(1.15) rotate(5deg);
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    animation: fadeZoom 1.8s ease;
+}
+
+header img {
+    width: 350px;
+    border-radius: 15px;
+    animation: rotateBounce 6s infinite alternate;
+}
+
+ul {
+    list-style: circle;
+    padding: 20px 50px;
+    animation: fadeSlideLeft 2s ease forwards;
+}
+
+@keyframes fadeZoom {
+    from { opacity: 0; transform: scale(0.8);}
+    to { opacity: 1; transform: scale(1);}
+}
+
+@keyframes rotateBounce {
+    0% { transform: rotate(0deg);}
+    50% { transform: rotate(10deg);}
+    100% { transform: rotate(-10deg);}
+}
+
+@keyframes fadeSlideLeft {
+    from { opacity: 0; transform: translateX(-50px);}
+    to { opacity: 1; transform: translateX(0);}
+}
+
+
+
+/* Contact Page CSS */
+body {
+    font-family: 'Tahoma', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: beige;
+    transition: background 1s ease;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #198754;
+    padding: 15px;
+    margin: 0;
+}
+
+.navbar li { margin: 0 20px; }
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navbar a:hover {
+    color: #0dcaf0;
+    transform: scale(1.1) rotate(-2deg);
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    animation: fadeIn 2s ease;
+}
+
+header img {
+    width: 650px;
+    border-radius: inherit;
+    animation: float 3s infinite alternate;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    animation: formFade 2s ease;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 2px solid #198754;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #0dcaf0;
+    box-shadow: 0 0 10px rgba(13, 202, 240, 0.5);
+    outline: none;
+}
+
+button {
+    padding: 12px;
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #0dcaf0;
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes float {
+    0% { transform: translateY(0);}
+    100% { transform: translateY(-15px);}
+}
+
+@keyframes formFade {
+    from { opacity: 0; transform: translateY(30px);}
+    to { opacity: 1; transform: translateY(0);}
+}
